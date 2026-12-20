@@ -1,26 +1,26 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
+about: Report a problem with CivicsRoom
+title: ""
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## Problem
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+Describe what happened.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+## Steps to reproduce
 
-**Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+1. Describe the first step.
+2. Describe the next step.
 
-**Additional context**
-Add any other context or screenshots here.
+## Expected behavior
+
+Describe what you expected.
+
+## Environment
+
+Include your browser, operating system and application version if available. Remove personal information and study transcripts from attachments.
+
+For security issues, use the [private reporting channel](../SECURITY.md).

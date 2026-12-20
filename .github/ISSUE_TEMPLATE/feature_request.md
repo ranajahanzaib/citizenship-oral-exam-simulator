@@ -1,19 +1,19 @@
 ---
 name: Feature request
-about: Suggest an idea for this project
-title: ''
+about: Suggest an improvement to CivicsRoom
+title: ""
 labels: enhancement
-assignees: ''
+assignees: ""
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+## Study need
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+Describe the learning or accessibility problem.
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+## Suggested improvement
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+Describe the behavior you would find useful.
+
+## Additional context
+
+Include relevant examples without personal information.
