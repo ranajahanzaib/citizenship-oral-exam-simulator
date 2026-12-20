@@ -1,0 +1,23 @@
+[
+  {
+    "version": "2008",
+    "url": "https://www.uscis.gov/civics-questions-and-answers-2008-version",
+    "sha256": "c93dddc708c1c8e6181dd143d0e9b52092b556365914560b640ff5a252018dd5",
+    "archiveSha256": "4c5ed38c0f0ea7d5eef935e391a2e53cc0a0a879733b8ab8e99bf571659d91f9",
+    "retrieved": "2026-12-19"
+  },
+  {
+    "version": "2025",
+    "url": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
+    "sha256": "f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c",
+    "archiveSha256": "f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c",
+    "retrieved": "2026-12-19"
+  },
+  {
+    "version": "updates",
+    "url": "https://www.uscis.gov/citizenship/testupdates",
+    "sha256": "d7179841e6214e166b8311b20f5ec08b5d3e7e2fe394e5a0c726528606482c50",
+    "archiveSha256": "c4be5562d177016a0af64c76a517dd7c21679e64261d772c7e91fbec6250dced",
+    "retrieved": "2026-12-19"
+  }
+]
